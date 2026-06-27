@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Ciberseguridad - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        <h2>Iniciar Sesión Inseguro</h2>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Usuario / Correo</label>
+                <input type="text" id="username" required placeholder="ejemplo@correo.com">
+            </div>
+            <div class="input-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" required placeholder="Ingresa tu clave">
+            </div>
+            <button type="submit">Enviar por la Red</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
